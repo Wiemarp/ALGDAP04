@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="ALGDAP04.Benchmarks/ALGDAP04.Benchmarks.csproj" />
+  <Project Path="ALGDAP04/ALGDAP04.csproj" />
+  <Project Path="ALGDAP04.Tests/ALGDAP04.Tests.csproj" />
+</Solution>
