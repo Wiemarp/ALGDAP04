@@ -8,10 +8,9 @@ public class RandomPickerTests
     [Fact]
     public void PickReturnsAPostAtTheChosenIndex()
     {
-        var picker = new RandomPicker<Post>(new LastIndexRandom());
-        picker.Add(new Post(1, "Alice", "Hello!"));
+        var firstPost = new Post(1, "Alice", "Hello!");
         var lastPost = new Post(2, "Bob", "Another post");
-        picker.Add(lastPost);
+        var picker = new RandomPicker<Post>(new[] { firstPost, lastPost }, new LastIndexRandom());
 
         Assert.Equal(lastPost, picker.Pick());
     }
@@ -19,8 +18,7 @@ public class RandomPickerTests
     [Fact]
     public void PickCanReturnTheSameItemMoreThanOnce()
     {
-        var picker = new RandomPicker<int>();
-        picker.Add(42);
+        var picker = new RandomPicker<int>(new[] { 42 });
 
         Assert.Equal(42, picker.Pick());
         Assert.Equal(42, picker.Pick());

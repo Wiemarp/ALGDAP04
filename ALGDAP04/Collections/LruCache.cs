@@ -14,6 +14,17 @@ public sealed class LruCache<TKey, TValue> where TKey : notnull
         _capacity = capacity;
     }
 
+    public LruCache(int capacity, IEnumerable<KeyValuePair<TKey, TValue>> items)
+        : this(capacity)
+    {
+        ArgumentNullException.ThrowIfNull(items);
+
+        foreach (var item in items)
+        {
+            Put(item.Key, item.Value);
+        }
+    }
+
     public bool TryGet(TKey key, [MaybeNullWhen(false)] out TValue value)
     {
         if (!_lookup.TryGetValue(key, out var node))

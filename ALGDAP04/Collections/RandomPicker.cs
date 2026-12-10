@@ -10,6 +10,13 @@ public sealed class RandomPicker<T>
         _random = random ?? Random.Shared;
     }
 
+    public RandomPicker(IEnumerable<T> items, Random? random = null)
+        : this(random)
+    {
+        ArgumentNullException.ThrowIfNull(items);
+        _items.AddRange(items);
+    }
+
     public void Add(T item)
     {
         _items.Add(item);

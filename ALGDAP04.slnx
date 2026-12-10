@@ -3,8 +3,8 @@
     <File Path=".gitignore" />
     <File Path="README.md" />
   </Folder>
-  <Project Path="../../../../../../source/repos/ALGDAP04/ALGDAP04.Benchmarks/ALGDAP04.Benchmarks.csproj" />
-  <Project Path="../../../../../../source/repos/ALGDAP04/ALGDAP04.Practice/ALGDAP04.Practice.csproj" Id="5993098b-b5f3-498c-9284-68443880a9d3" />
-  <Project Path="../../../../../../source/repos/ALGDAP04/ALGDAP04.Tests/ALGDAP04.Tests.csproj" />
-  <Project Path="../../../../../../source/repos/ALGDAP04/ALGDAP04/ALGDAP04.csproj" />
+  <Project Path="ALGDAP04.Benchmarks/ALGDAP04.Benchmarks.csproj" />
+  <Project Path="ALGDAP04.Practice/ALGDAP04.Practice.csproj" Id="5993098b-b5f3-498c-9284-68443880a9d3" />
+  <Project Path="ALGDAP04.Tests/ALGDAP04.Tests.csproj" />
+  <Project Path="ALGDAP04/ALGDAP04.csproj" />
 </Solution>
